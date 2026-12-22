@@ -1,7 +1,7 @@
-# Counter Fixture
+# Hello World
 
-A single-screen React Native Community CLI app for Android. The count starts
-at zero, can go negative, and lives in memory. Reset returns it to zero.
+A React Native Community CLI app for Android that displays only a centered
+Hello World heading with the test ID `heading`.
 
 ## Windows setup
 
@@ -46,8 +46,8 @@ debug app for the connected emulator's architecture.
 npm.cmd run android
 ```
 
-Tap Increment, then change the heading in `App.tsx` and save. Fast Refresh
-should show the edit and retain the count. If needed, open the developer
+Change the heading in `App.tsx` and save. Fast Refresh
+should show the edit. If needed, open the developer
 menu with `adb.exe shell input keyevent 82` and enable Fast Refresh.
 Rebuild after native changes.
 
@@ -69,13 +69,3 @@ For the x86_64 emulator, build the debug APK without installing it.
 
 The output is `android/app/build/outputs/apk/debug/app-debug.apk`. The
 template debug keystore is for local development only.
-
-## Automation selectors
-
-| testID | Accessibility label |
-| --- | --- |
-| `heading` | Hello World |
-| `counter` | Count: 0 (updates with the value) |
-| `increment` | Increment |
-| `decrement` | Decrement |
-| `reset` | Reset |
