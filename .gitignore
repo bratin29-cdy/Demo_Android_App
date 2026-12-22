@@ -1,0 +1,16 @@
+node_modules/
+*.log
+.metro-cache/
+.gradle/
+.kotlin/
+.cxx/
+build/
+local.properties
+*.keystore
+!android/app/debug.keystore
+*.jks
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+.env*
