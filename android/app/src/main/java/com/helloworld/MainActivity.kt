@@ -1,4 +1,4 @@
-package com.democounterfixture
+package com.helloworld
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
@@ -10,7 +10,7 @@ class MainActivity : ReactActivity() {
    * Returns the name of the main component registered from JavaScript. This is used to schedule
    * rendering of the component.
    */
-  override fun getMainComponentName(): String = "HelloWorld"
+  override fun getMainComponentName(): String = "helloworld"
 
   /**
    * Returns the instance of the [ReactActivityDelegate].

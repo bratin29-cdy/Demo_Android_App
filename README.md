@@ -1,4 +1,4 @@
-# Hello World
+# helloworld
 
 A React Native Community CLI app for Android that displays only a centered
 Hello World heading with the test ID `heading`.
@@ -21,10 +21,10 @@ adb.exe devices
 ```
 
 If no emulator is running, start one in Android Studio Device Manager or use
-the following command with your AVD name. This machine uses `DemoCounter35`.
+the following command to start the first available AVD.
 
 ```powershell
-Start-Process emulator.exe -ArgumentList '-avd','DemoCounter35'
+Start-Process emulator.exe -ArgumentList '-avd',(emulator.exe -list-avds | Select-Object -First 1)
 ```
 
 Wait for Android to boot and check that `adb.exe devices` shows one emulator
@@ -56,7 +56,7 @@ running and run the following commands.
 
 ```powershell
 adb.exe reverse tcp:8082 tcp:8082
-adb.exe shell am start -n com.democounterfixture/.MainActivity
+adb.exe shell am start -n com.helloworld/.MainActivity
 ```
 
 ## Build only
