@@ -4,7 +4,7 @@ export default function App() {
   return (
     <View style={styles.screen}>
       <Text accessibilityRole="header" testID="heading" style={styles.title}>
-        Hello World
+        What's up
       </Text>
     </View>
   );
