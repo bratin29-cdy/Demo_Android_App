@@ -1,0 +1,211 @@
+{
+  "planVersion": 1,
+  "planHash": "462645a628ffaafeae9017b3fe661ba8bde61cdf16ecf0c16079f43376321a00",
+  "attempt": "4182e6e3-1c0b-4c20-b3e1-47a16ee7f9ca",
+  "source": "548c3cf5cf5f8bea173d96ab1388bec6c8456852c27c05f5eacf68630a410f5b",
+  "apkSha256": "54750c194e81d5864ed94f2da0ed89a47227a11c63ea2ff78935949d04dcb28f",
+  "nativeFingerprint": "112ae1f9db328219b766d8dbd89992bb5b5ae806e48bd66fccbcee14ebceda97",
+  "apkReused": true,
+  "revision": "df0b6b1d652fe313ce6bfe22f2f345e69fffdedb",
+  "image": "sha256:681650c35065e7e72ef0e34ad134852a51d1105ef4cb4790959cab735fc0fbd0",
+  "device": "emulator-5554",
+  "package": "com.helloworld",
+  "launched": true,
+  "started": "2026-12-23T09:13:55.497Z",
+  "finished": "2026-12-23T09:15:27.171Z",
+  "status": "passed",
+  "issue": "—",
+  "exclusions": [],
+  "priorAttempts": [],
+  "filesHash": "3f7892735d67716111b72e64cb42cba51b1dc7c2e703d5f3a2a17f0cc438bf54",
+  "cases": [
+    {
+      "caseId": "counter_init",
+      "requirementId": "counter_init",
+      "title": "Counter screen shows initial state on fresh launch",
+      "priority": "required",
+      "status": "passed",
+      "steps": [
+        {
+          "step": "1",
+          "action": "launch_app",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Activity restarted",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "2",
+          "action": "assert_text_visible",
+          "status": "passed",
+          "expected": "Counter App",
+          "observed": "Counter App",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "3",
+          "action": "assert_value_equals",
+          "status": "passed",
+          "expected": "0",
+          "observed": "0",
+          "error": "—",
+          "captureError": "—"
+        }
+      ]
+    },
+    {
+      "caseId": "counter_buttons",
+      "requirementId": "counter_buttons",
+      "title": "Increment and decrement buttons update the count",
+      "priority": "required",
+      "status": "passed",
+      "steps": [
+        {
+          "step": "1",
+          "action": "launch_app",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Activity restarted",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "2",
+          "action": "tap",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Tapped {\"resourceId\":\"increment-button\"} at 722,1388",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "3",
+          "action": "assert_value_equals",
+          "status": "passed",
+          "expected": "1",
+          "observed": "1",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "4",
+          "action": "tap",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Tapped {\"resourceId\":\"decrement-button\"} at 359,1388",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "5",
+          "action": "assert_value_equals",
+          "status": "passed",
+          "expected": "0",
+          "observed": "0",
+          "error": "—",
+          "captureError": "—"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "name": "001-before.png",
+      "caseId": "counter_init",
+      "stepId": "1",
+      "phase": "before",
+      "createdAt": "2026-12-23T09:14:33.156Z",
+      "sha256": "de88bfa4d6728ab4ffee76b89d12732871d131cbc7f8601e8fae8915453b047c"
+    },
+    {
+      "name": "002-after.png",
+      "caseId": "counter_init",
+      "stepId": "1",
+      "phase": "after",
+      "createdAt": "2026-12-23T09:14:37.944Z",
+      "sha256": "b600459b1e1cfd59cc4c86a847f0c43701adfc746bb4fc61a12592b8f2a001b7"
+    },
+    {
+      "name": "003-after.png",
+      "caseId": "counter_init",
+      "stepId": "2",
+      "phase": "after",
+      "createdAt": "2026-12-23T09:14:43.705Z",
+      "sha256": "de88bfa4d6728ab4ffee76b89d12732871d131cbc7f8601e8fae8915453b047c"
+    },
+    {
+      "name": "004-after.png",
+      "caseId": "counter_init",
+      "stepId": "3",
+      "phase": "after",
+      "createdAt": "2026-12-23T09:14:47.883Z",
+      "sha256": "de88bfa4d6728ab4ffee76b89d12732871d131cbc7f8601e8fae8915453b047c"
+    },
+    {
+      "name": "005-before.png",
+      "caseId": "counter_buttons",
+      "stepId": "1",
+      "phase": "before",
+      "createdAt": "2026-12-23T09:14:57.095Z",
+      "sha256": "de88bfa4d6728ab4ffee76b89d12732871d131cbc7f8601e8fae8915453b047c"
+    },
+    {
+      "name": "006-after.png",
+      "caseId": "counter_buttons",
+      "stepId": "1",
+      "phase": "after",
+      "createdAt": "2026-12-23T09:15:04.150Z",
+      "sha256": "d8cbfc224f5078c5888df0ae578b6ddbd19fa8e679b459f52245f56126a3981c"
+    },
+    {
+      "name": "007-before.png",
+      "caseId": "counter_buttons",
+      "stepId": "2",
+      "phase": "before",
+      "createdAt": "2026-12-23T09:15:05.715Z",
+      "sha256": "de88bfa4d6728ab4ffee76b89d12732871d131cbc7f8601e8fae8915453b047c"
+    },
+    {
+      "name": "008-after.png",
+      "caseId": "counter_buttons",
+      "stepId": "2",
+      "phase": "after",
+      "createdAt": "2026-12-23T09:15:10.543Z",
+      "sha256": "cfec158431db0b5a0a5c020a2f5955de1e0ff79051fd1c2342ef37af6d932be5"
+    },
+    {
+      "name": "009-after.png",
+      "caseId": "counter_buttons",
+      "stepId": "3",
+      "phase": "after",
+      "createdAt": "2026-12-23T09:15:14.674Z",
+      "sha256": "cfec158431db0b5a0a5c020a2f5955de1e0ff79051fd1c2342ef37af6d932be5"
+    },
+    {
+      "name": "010-before.png",
+      "caseId": "counter_buttons",
+      "stepId": "4",
+      "phase": "before",
+      "createdAt": "2026-12-23T09:15:15.367Z",
+      "sha256": "cfec158431db0b5a0a5c020a2f5955de1e0ff79051fd1c2342ef37af6d932be5"
+    },
+    {
+      "name": "011-after.png",
+      "caseId": "counter_buttons",
+      "stepId": "4",
+      "phase": "after",
+      "createdAt": "2026-12-23T09:15:20.208Z",
+      "sha256": "de88bfa4d6728ab4ffee76b89d12732871d131cbc7f8601e8fae8915453b047c"
+    },
+    {
+      "name": "012-after.png",
+      "caseId": "counter_buttons",
+      "stepId": "5",
+      "phase": "after",
+      "createdAt": "2026-12-23T09:15:24.250Z",
+      "sha256": "de88bfa4d6728ab4ffee76b89d12732871d131cbc7f8601e8fae8915453b047c"
+    }
+  ]
+}
