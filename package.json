@@ -5,6 +5,7 @@
   "scripts": {
     "start": "react-native start --host 127.0.0.1 --port 8082",
     "android": "react-native run-android --port 8082 --no-packager --active-arch-only",
+    "test:android": "node --test e2e/hello-world.test.mjs",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

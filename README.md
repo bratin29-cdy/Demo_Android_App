@@ -59,6 +59,20 @@ adb.exe reverse tcp:8082 tcp:8082
 adb.exe shell am start -n com.helloworld/.MainActivity
 ```
 
+## Android end-to-end test
+
+With Metro running on port 8082 and the debug app installed on one unlocked
+emulator, run this command from the repository root.
+
+```powershell
+npm.cmd run test:android
+```
+
+The test restarts the app, waits up to 45 seconds for the `heading` element
+in Android's UI hierarchy, and checks that its text is exactly `Hello World`.
+It uses Node's built-in test runner and Android UI Automator via ADB.
+No additional packages are needed.
+
 ## Build only
 
 For the x86_64 emulator, build the debug APK without installing it.
