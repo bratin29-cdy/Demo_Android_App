@@ -1,0 +1,495 @@
+{
+  "planVersion": 1,
+  "planHash": "dac8b0b59df1d611a0705aabf58e76024d99463a28125e46178249fd06663a77",
+  "attempt": "4eef82a6-f449-4f60-a567-ca0541945663",
+  "source": "923f6db3c2996730bcab029422c7b4fe80b3060e5321bba97b7816b783015ddd",
+  "apkSha256": "bb816c706db78b506970ed75f13185f0e6b29f76670052fc103355ac82886379",
+  "nativeFingerprint": "112ae1f9db328219b766d8dbd89992bb5b5ae806e48bd66fccbcee14ebceda97",
+  "apkReused": true,
+  "revision": "242893e18ea7e653084b5aeb4fc38fc5132cc09f",
+  "image": "sha256:681650c35065e7e72ef0e34ad134852a51d1105ef4cb4790959cab735fc0fbd0",
+  "device": "emulator-5554",
+  "package": "com.helloworld",
+  "launched": true,
+  "started": "2026-12-23T15:05:19.523Z",
+  "finished": "2026-12-23T15:08:36.263Z",
+  "status": "passed",
+  "issue": "—",
+  "exclusions": [
+    "Android end-to-end launch/install/build flow is not covered here.",
+    "Native layout, colors, Fast Refresh, and accessibility role behavior are not asserted unless exposed by stable text or testID.",
+    "History ordering beyond the visible most-recent entries is not covered."
+  ],
+  "priorAttempts": [
+    {
+      "id": "813b81da-6c0f-416c-807f-3ce7e710ae19",
+      "status": "blocked",
+      "source": "923f6db3c2996730bcab029422c7b4fe80b3060e5321bba97b7816b783015ddd",
+      "filesHash": "e575f5e2ce04247d57b0a915b7e92642350f76c2ec22e53f2e12fc9eab6bf182",
+      "images": [],
+      "errors": [
+        "metro · Metro could not bundle the Android entry point. metro · Metro could not bundle the Android entry point."
+      ]
+    }
+  ],
+  "filesHash": "e575f5e2ce04247d57b0a915b7e92642350f76c2ec22e53f2e12fc9eab6bf182",
+  "cases": [
+    {
+      "caseId": "counter_default_state",
+      "requirementId": "req_default_state",
+      "title": "App opens showing the default counter dashboard",
+      "priority": "required",
+      "status": "passed",
+      "steps": [
+        {
+          "step": "1",
+          "action": "launch_app",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Activity restarted",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "2",
+          "action": "assert_text_visible",
+          "status": "passed",
+          "expected": "Counter Studio",
+          "observed": "Counter Studio",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "3",
+          "action": "assert_text_visible",
+          "status": "passed",
+          "expected": "Current Count",
+          "observed": "Current Count",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "4",
+          "action": "assert_value_equals",
+          "status": "passed",
+          "expected": "0",
+          "observed": "0",
+          "error": "—",
+          "captureError": "—"
+        }
+      ]
+    },
+    {
+      "caseId": "counter_increment_reset",
+      "requirementId": "req_counter_controls",
+      "title": "Increment, decrement, and reset update the count and history",
+      "priority": "required",
+      "status": "passed",
+      "steps": [
+        {
+          "step": "1",
+          "action": "launch_app",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Activity restarted",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "2",
+          "action": "tap",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Tapped {\"resourceId\":\"increment-button\"} at 791,1194",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "3",
+          "action": "assert_value_equals",
+          "status": "passed",
+          "expected": "1",
+          "observed": "1",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "4",
+          "action": "tap",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Tapped {\"resourceId\":\"decrement-button\"} at 289,1194",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "5",
+          "action": "assert_value_equals",
+          "status": "passed",
+          "expected": "0",
+          "observed": "0",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "6",
+          "action": "tap",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Tapped {\"resourceId\":\"reset-button\"} at 540,1704",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "7",
+          "action": "assert_value_equals",
+          "status": "passed",
+          "expected": "0",
+          "observed": "0",
+          "error": "—",
+          "captureError": "—"
+        }
+      ]
+    },
+    {
+      "caseId": "counter_step_bounds",
+      "requirementId": "req_step_bounds",
+      "title": "Step controls stay within the configured bounds and affect counting",
+      "priority": "required",
+      "status": "passed",
+      "steps": [
+        {
+          "step": "1",
+          "action": "launch_app",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Activity restarted",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "2",
+          "action": "tap",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Tapped {\"resourceId\":\"step-up-button\"} at 791,1392",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "3",
+          "action": "tap",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Tapped {\"resourceId\":\"step-up-button\"} at 791,1392",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "4",
+          "action": "assert_value_equals",
+          "status": "passed",
+          "expected": "0",
+          "observed": "0",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "5",
+          "action": "tap",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Tapped {\"resourceId\":\"increment-button\"} at 791,1194",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "6",
+          "action": "assert_value_equals",
+          "status": "passed",
+          "expected": "3",
+          "observed": "3",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "7",
+          "action": "tap",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Tapped {\"resourceId\":\"step-down-button\"} at 289,1392",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "8",
+          "action": "tap",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Tapped {\"resourceId\":\"step-down-button\"} at 289,1392",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "9",
+          "action": "assert_value_equals",
+          "status": "passed",
+          "expected": "3",
+          "observed": "3",
+          "error": "—",
+          "captureError": "—"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "name": "001-before.png",
+      "caseId": "counter_default_state",
+      "stepId": "1",
+      "phase": "before",
+      "createdAt": "2026-12-23T15:06:08.794Z",
+      "sha256": "d708e07dec1a27f09ce7e5699779514398b35d48cbcdc050ffbd8da834310c51"
+    },
+    {
+      "name": "002-after.png",
+      "caseId": "counter_default_state",
+      "stepId": "1",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:06:16.889Z",
+      "sha256": "a72ded747d999758aa116d74b57d04b84df80c416d9181c528f3a98b6ae3e6f7"
+    },
+    {
+      "name": "003-after.png",
+      "caseId": "counter_default_state",
+      "stepId": "2",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:06:24.054Z",
+      "sha256": "d708e07dec1a27f09ce7e5699779514398b35d48cbcdc050ffbd8da834310c51"
+    },
+    {
+      "name": "004-after.png",
+      "caseId": "counter_default_state",
+      "stepId": "3",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:06:28.369Z",
+      "sha256": "d708e07dec1a27f09ce7e5699779514398b35d48cbcdc050ffbd8da834310c51"
+    },
+    {
+      "name": "005-after.png",
+      "caseId": "counter_default_state",
+      "stepId": "4",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:06:32.732Z",
+      "sha256": "d708e07dec1a27f09ce7e5699779514398b35d48cbcdc050ffbd8da834310c51"
+    },
+    {
+      "name": "006-before.png",
+      "caseId": "counter_increment_reset",
+      "stepId": "1",
+      "phase": "before",
+      "createdAt": "2026-12-23T15:06:42.776Z",
+      "sha256": "18a1d23fcf6356961b0ce69f1da7715e53eb7aee423e32c2cfdcf31287984d9a"
+    },
+    {
+      "name": "007-after.png",
+      "caseId": "counter_increment_reset",
+      "stepId": "1",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:06:49.756Z",
+      "sha256": "10e02564619b6fb39c90883b35493800582cc1a57444a4948cb4a9989ad80d10"
+    },
+    {
+      "name": "008-before.png",
+      "caseId": "counter_increment_reset",
+      "stepId": "2",
+      "phase": "before",
+      "createdAt": "2026-12-23T15:06:51.691Z",
+      "sha256": "66b2e831678cde930d3b27166d1b1383a2533a6a493b31af3c33a1aec0774f32"
+    },
+    {
+      "name": "009-after.png",
+      "caseId": "counter_increment_reset",
+      "stepId": "2",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:06:57.697Z",
+      "sha256": "7fa2b2db535a443444e9f66a057831b6e81b7abd35988dde32129f04ba0d1cb7"
+    },
+    {
+      "name": "010-after.png",
+      "caseId": "counter_increment_reset",
+      "stepId": "3",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:07:01.903Z",
+      "sha256": "eba728ba2d0df17829386c90f1e6109849213a9af8f79cc998d4831753b4d8bd"
+    },
+    {
+      "name": "011-before.png",
+      "caseId": "counter_increment_reset",
+      "stepId": "4",
+      "phase": "before",
+      "createdAt": "2026-12-23T15:07:02.662Z",
+      "sha256": "eba728ba2d0df17829386c90f1e6109849213a9af8f79cc998d4831753b4d8bd"
+    },
+    {
+      "name": "012-after.png",
+      "caseId": "counter_increment_reset",
+      "stepId": "4",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:07:07.883Z",
+      "sha256": "b97f93d3e48df2f93c4bbe40e0b6cfc9573a5f027e283d7edf1cb91152bcfbc5"
+    },
+    {
+      "name": "013-after.png",
+      "caseId": "counter_increment_reset",
+      "stepId": "5",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:07:12.027Z",
+      "sha256": "b97f93d3e48df2f93c4bbe40e0b6cfc9573a5f027e283d7edf1cb91152bcfbc5"
+    },
+    {
+      "name": "014-before.png",
+      "caseId": "counter_increment_reset",
+      "stepId": "6",
+      "phase": "before",
+      "createdAt": "2026-12-23T15:07:12.748Z",
+      "sha256": "b97f93d3e48df2f93c4bbe40e0b6cfc9573a5f027e283d7edf1cb91152bcfbc5"
+    },
+    {
+      "name": "015-after.png",
+      "caseId": "counter_increment_reset",
+      "stepId": "6",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:07:18.188Z",
+      "sha256": "1bbc688cc941f323dae0d32fcef63c7028c4af3b30142b0f56fbc6b6d0eeaafb"
+    },
+    {
+      "name": "016-after.png",
+      "caseId": "counter_increment_reset",
+      "stepId": "7",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:07:22.988Z",
+      "sha256": "1bbc688cc941f323dae0d32fcef63c7028c4af3b30142b0f56fbc6b6d0eeaafb"
+    },
+    {
+      "name": "017-before.png",
+      "caseId": "counter_step_bounds",
+      "stepId": "1",
+      "phase": "before",
+      "createdAt": "2026-12-23T15:07:32.987Z",
+      "sha256": "925194f4ad3d5efdfcc0d7b1b27c06639f8e4fcbcf57fea12cf5bf16ff9ca63c"
+    },
+    {
+      "name": "018-after.png",
+      "caseId": "counter_step_bounds",
+      "stepId": "1",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:07:41.501Z",
+      "sha256": "6d7f49c36e40835361c21e23d52dde5ae131fea9f537b2278486a0ac31c3aa71"
+    },
+    {
+      "name": "019-before.png",
+      "caseId": "counter_step_bounds",
+      "stepId": "2",
+      "phase": "before",
+      "createdAt": "2026-12-23T15:07:43.924Z",
+      "sha256": "90e6056608d23e579603647edebc7bf3b5f0436924782a352b58c37b98410728"
+    },
+    {
+      "name": "020-after.png",
+      "caseId": "counter_step_bounds",
+      "stepId": "2",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:07:50.711Z",
+      "sha256": "7ccba9b3e52714dc03ae50241c5655557d8e04a85d292997f83e5c59836aea57"
+    },
+    {
+      "name": "021-before.png",
+      "caseId": "counter_step_bounds",
+      "stepId": "3",
+      "phase": "before",
+      "createdAt": "2026-12-23T15:07:51.803Z",
+      "sha256": "7ccba9b3e52714dc03ae50241c5655557d8e04a85d292997f83e5c59836aea57"
+    },
+    {
+      "name": "022-after.png",
+      "caseId": "counter_step_bounds",
+      "stepId": "3",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:07:56.876Z",
+      "sha256": "62cad2bfdefc8717008a09489e36b99c397dc5829b462dfcdecba687e682d7b0"
+    },
+    {
+      "name": "023-after.png",
+      "caseId": "counter_step_bounds",
+      "stepId": "4",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:08:01.366Z",
+      "sha256": "848b82a9e15dcefb19b45e1f6df51b0f69595c05135cae420ea01aecc426eb43"
+    },
+    {
+      "name": "024-before.png",
+      "caseId": "counter_step_bounds",
+      "stepId": "5",
+      "phase": "before",
+      "createdAt": "2026-12-23T15:08:02.553Z",
+      "sha256": "848b82a9e15dcefb19b45e1f6df51b0f69595c05135cae420ea01aecc426eb43"
+    },
+    {
+      "name": "025-after.png",
+      "caseId": "counter_step_bounds",
+      "stepId": "5",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:08:07.632Z",
+      "sha256": "5fde21dfefa652b898793b2597ef6d05b93e2279ca7e9fa2042a3b89369ceae4"
+    },
+    {
+      "name": "026-after.png",
+      "caseId": "counter_step_bounds",
+      "stepId": "6",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:08:12.155Z",
+      "sha256": "5fde21dfefa652b898793b2597ef6d05b93e2279ca7e9fa2042a3b89369ceae4"
+    },
+    {
+      "name": "027-before.png",
+      "caseId": "counter_step_bounds",
+      "stepId": "7",
+      "phase": "before",
+      "createdAt": "2026-12-23T15:08:13.022Z",
+      "sha256": "5fde21dfefa652b898793b2597ef6d05b93e2279ca7e9fa2042a3b89369ceae4"
+    },
+    {
+      "name": "028-after.png",
+      "caseId": "counter_step_bounds",
+      "stepId": "7",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:08:18.279Z",
+      "sha256": "89183d93e5fed8348eec5baef9c16c77ae5651afa0c93471314987796ba47721"
+    },
+    {
+      "name": "029-before.png",
+      "caseId": "counter_step_bounds",
+      "stepId": "8",
+      "phase": "before",
+      "createdAt": "2026-12-23T15:08:19.176Z",
+      "sha256": "89183d93e5fed8348eec5baef9c16c77ae5651afa0c93471314987796ba47721"
+    },
+    {
+      "name": "030-after.png",
+      "caseId": "counter_step_bounds",
+      "stepId": "8",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:08:24.688Z",
+      "sha256": "eefb6e66510a178faf2e9b9c0c88854bf9519997a3c0d091c4a3ed4b3644c51d"
+    },
+    {
+      "name": "031-after.png",
+      "caseId": "counter_step_bounds",
+      "stepId": "9",
+      "phase": "after",
+      "createdAt": "2026-12-23T15:08:28.937Z",
+      "sha256": "eefb6e66510a178faf2e9b9c0c88854bf9519997a3c0d091c4a3ed4b3644c51d"
+    }
+  ]
+}

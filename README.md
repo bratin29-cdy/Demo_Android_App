@@ -1,7 +1,15 @@
 # helloworld
 
-A React Native Community CLI app for Android that displays only a centered
-Hello World heading with the test ID `heading`.
+A modular React Native counter app for Android with reusable components for the
+screen, button, stats, and history sections.
+
+## What the app does
+
+- Shows the current count with a styled dashboard layout
+- Increments and decrements the value using a configurable step
+- Prevents the count from dropping below zero
+- Lets you raise or lower the step size between 1 and 10
+- Keeps a short history of recent counter values
 
 ## Windows setup
 
@@ -46,10 +54,10 @@ debug app for the connected emulator's architecture.
 npm.cmd run android
 ```
 
-Change the heading in `App.tsx` and save. Fast Refresh
-should show the edit. If needed, open the developer
-menu with `adb.exe shell input keyevent 82` and enable Fast Refresh.
-Rebuild after native changes.
+Edit `components/CounterScreen.tsx`, `components/CounterButton.tsx`, or
+`components/CounterStat.tsx` and save. Fast Refresh should show the change.
+If needed, open the developer menu with `adb.exe shell input keyevent 82` and
+enable Fast Refresh. Rebuild after native changes.
 
 To reopen an installed build after restarting the emulator, keep Metro
 running and run the following commands.
@@ -69,7 +77,7 @@ npm.cmd run test:android
 ```
 
 The test restarts the app, waits up to 45 seconds for the `heading` element
-in Android's UI hierarchy, and checks that its text is exactly `Hello World`.
+in Android's UI hierarchy, and checks that its text is exactly `Counter Studio`.
 It uses Node's built-in test runner and Android UI Automator via ADB.
 No additional packages are needed.
 
