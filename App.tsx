@@ -25,6 +25,14 @@ export default function App() {
 
         <Pressable
           accessibilityRole="button"
+          testID="reset-button"
+          onPress={() => setCount(0)}
+          style={styles.button}>
+          <Text style={styles.buttonText}>Reset</Text>
+        </Pressable>
+
+        <Pressable
+          accessibilityRole="button"
           testID="increment-button"
           onPress={() => setCount(value => value + 1)}
           style={styles.button}>
