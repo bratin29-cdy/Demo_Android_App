@@ -63,13 +63,13 @@ const styles = StyleSheet.create({
     flex: 1,
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: '#F4F7FB',
+    backgroundColor: '#FFF1F2',
     padding: 24,
   },
   title: {
     fontSize: 32,
     fontWeight: '700',
-    color: '#102A43',
+    color: '#9F1239',
     marginBottom: 20,
   },
   counterCard: {
@@ -84,17 +84,19 @@ const styles = StyleSheet.create({
     shadowRadius: 12,
     shadowOffset: {width: 0, height: 6},
     elevation: 4,
+    borderWidth: 1,
+    borderColor: '#FECACA',
   },
   count: {
     fontSize: 72,
     fontWeight: '800',
-    color: '#1F6FEB',
+    color: '#DC2626',
   },
   subtitle: {
     marginTop: 8,
     marginBottom: 20,
     fontSize: 16,
-    color: '#52606D',
+    color: '#7F1D1D',
     textAlign: 'center',
   },
   actions: {
@@ -106,7 +108,7 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     paddingHorizontal: 16,
     borderRadius: 12,
-    backgroundColor: '#1F6FEB',
+    backgroundColor: '#DC2626',
     alignItems: 'center',
   },
   buttonPressed: {
