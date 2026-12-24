@@ -1,0 +1,428 @@
+{
+  "planVersion": 2,
+  "planHash": "f3deacf25e7d653ee422e3c4e655b57a56777ef38da17c52ce6e492f0a938b6d",
+  "attempt": "ddbe50e9-dd9f-4c2f-95f8-c7a4ba98ed94",
+  "source": "923f6db3c2996730bcab029422c7b4fe80b3060e5321bba97b7816b783015ddd",
+  "apkSha256": "54750c194e81d5864ed94f2da0ed89a47227a11c63ea2ff78935949d04dcb28f",
+  "nativeFingerprint": "112ae1f9db328219b766d8dbd89992bb5b5ae806e48bd66fccbcee14ebceda97",
+  "apkReused": true,
+  "revision": "ac90056f8f9481fbaa1362e3f70f3ae2423eca3c",
+  "image": "sha256:681650c35065e7e72ef0e34ad134852a51d1105ef4cb4790959cab735fc0fbd0",
+  "device": "emulator-5554",
+  "package": "com.helloworld",
+  "launched": true,
+  "started": "2026-12-24T13:28:40.846Z",
+  "finished": "2026-12-24T13:32:33.888Z",
+  "status": "passed",
+  "issue": "—",
+  "exclusions": [
+    "Modular programming structure beyond the shown extracted CounterButton component cannot be validated from runtime UI alone.",
+    "Any implementation details inside App.tsx versus separate files are not observable through UI acceptance checks.",
+    "[withheld]",
+    "Modular file extraction itself is not directly observable through runtime UI checks.",
+    "Any behavior not represented by the shown screen, heading, count, or buttons is out of scope."
+  ],
+  "priorAttempts": [],
+  "filesHash": "fa0da8950108c57aae848e253490ba8cf94951c4aedf4ab9899311db3f4e66bd",
+  "cases": [
+    {
+      "caseId": "theme_red_ui",
+      "requirementId": "red_theme_counter_ui",
+      "title": "Verify the app opens with the red theme counter screen",
+      "priority": "required",
+      "status": "passed",
+      "steps": [
+        {
+          "step": "1",
+          "action": "launch_app",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Activity restarted",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "2",
+          "action": "assert_text_visible",
+          "status": "passed",
+          "expected": "Counter App",
+          "observed": "Counter App",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "3",
+          "action": "assert_value_equals",
+          "status": "passed",
+          "expected": "0",
+          "observed": "0",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "4",
+          "action": "assert_text_visible",
+          "status": "passed",
+          "expected": "Tap the buttons to update the count.",
+          "observed": "Tap the buttons to update the count.",
+          "error": "—",
+          "captureError": "—"
+        }
+      ]
+    },
+    {
+      "caseId": "theme_red_controls",
+      "requirementId": "red_theme_controls",
+      "title": "Verify counter actions still work under the updated theme",
+      "priority": "required",
+      "status": "passed",
+      "steps": [
+        {
+          "step": "1",
+          "action": "launch_app",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Activity restarted",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "2",
+          "action": "tap",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Tapped {\"resourceId\":\"increment-button\"} at 804,1456",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "3",
+          "action": "tap",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Tapped {\"resourceId\":\"reset-button\"} at 540,1456",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "4",
+          "action": "assert_value_equals",
+          "status": "passed",
+          "expected": "0",
+          "observed": "0",
+          "error": "—",
+          "captureError": "—"
+        }
+      ]
+    },
+    {
+      "caseId": "counter_screen_initial",
+      "requirementId": "counter_screen_initial_state",
+      "title": "Verify the counter screen opens with the expected heading and initial count",
+      "priority": "required",
+      "status": "passed",
+      "steps": [
+        {
+          "step": "1",
+          "action": "launch_app",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Activity restarted",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "2",
+          "action": "assert_text_visible",
+          "status": "passed",
+          "expected": "Counter App",
+          "observed": "Counter App",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "3",
+          "action": "assert_value_equals",
+          "status": "passed",
+          "expected": "0",
+          "observed": "0",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "4",
+          "action": "assert_text_visible",
+          "status": "passed",
+          "expected": "Tap the buttons to update the count.",
+          "observed": "Tap the buttons to update the count.",
+          "error": "—",
+          "captureError": "—"
+        }
+      ]
+    },
+    {
+      "caseId": "counter_screen_actions",
+      "requirementId": "counter_screen_increment_reset",
+      "title": "Verify increment, decrement, and reset update the displayed count",
+      "priority": "required",
+      "status": "passed",
+      "steps": [
+        {
+          "step": "1",
+          "action": "launch_app",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Activity restarted",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "2",
+          "action": "tap",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Tapped {\"resourceId\":\"increment-button\"} at 804,1456",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "3",
+          "action": "tap",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Tapped {\"resourceId\":\"decrement-button\"} at 276,1456",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "4",
+          "action": "tap",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Tapped {\"resourceId\":\"reset-button\"} at 540,1456",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "5",
+          "action": "assert_value_equals",
+          "status": "passed",
+          "expected": "0",
+          "observed": "0",
+          "error": "—",
+          "captureError": "—"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "name": "001-before.png",
+      "caseId": "theme_red_ui",
+      "stepId": "1",
+      "phase": "before",
+      "createdAt": "2026-12-24T13:29:56.343Z",
+      "sha256": "89738e5a5b3ce3db2cfaab6d2e8f3424a88ea6ac8c3d2b681ad19af21eb28b74"
+    },
+    {
+      "name": "002-after.png",
+      "caseId": "theme_red_ui",
+      "stepId": "1",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:30:04.526Z",
+      "sha256": "60a40f7e1380cdf4d59547358dc4fdb3dc650b8eb25c3acef13012a099979072"
+    },
+    {
+      "name": "003-after.png",
+      "caseId": "theme_red_ui",
+      "stepId": "2",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:30:10.425Z",
+      "sha256": "6da5ca157ce0b3ad15f50d2372a1828cb98632c0035b7be36da5b696190f3b97"
+    },
+    {
+      "name": "004-after.png",
+      "caseId": "theme_red_ui",
+      "stepId": "3",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:30:14.897Z",
+      "sha256": "6da5ca157ce0b3ad15f50d2372a1828cb98632c0035b7be36da5b696190f3b97"
+    },
+    {
+      "name": "005-after.png",
+      "caseId": "theme_red_ui",
+      "stepId": "4",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:30:19.803Z",
+      "sha256": "6da5ca157ce0b3ad15f50d2372a1828cb98632c0035b7be36da5b696190f3b97"
+    },
+    {
+      "name": "006-before.png",
+      "caseId": "theme_red_controls",
+      "stepId": "1",
+      "phase": "before",
+      "createdAt": "2026-12-24T13:30:32.594Z",
+      "sha256": "6da5ca157ce0b3ad15f50d2372a1828cb98632c0035b7be36da5b696190f3b97"
+    },
+    {
+      "name": "007-after.png",
+      "caseId": "theme_red_controls",
+      "stepId": "1",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:30:40.004Z",
+      "sha256": "ecd89d225b208383da0e9b5661334f97bd2452a7c28d34c026c9ccb6bdc894ad"
+    },
+    {
+      "name": "008-before.png",
+      "caseId": "theme_red_controls",
+      "stepId": "2",
+      "phase": "before",
+      "createdAt": "2026-12-24T13:30:41.929Z",
+      "sha256": "60a40f7e1380cdf4d59547358dc4fdb3dc650b8eb25c3acef13012a099979072"
+    },
+    {
+      "name": "009-after.png",
+      "caseId": "theme_red_controls",
+      "stepId": "2",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:30:48.535Z",
+      "sha256": "77b185fc2c14a2c97a8e712c3f8c9dde7799246ee0425e6018cddd72054edfcf"
+    },
+    {
+      "name": "010-before.png",
+      "caseId": "theme_red_controls",
+      "stepId": "3",
+      "phase": "before",
+      "createdAt": "2026-12-24T13:30:49.627Z",
+      "sha256": "77b185fc2c14a2c97a8e712c3f8c9dde7799246ee0425e6018cddd72054edfcf"
+    },
+    {
+      "name": "011-after.png",
+      "caseId": "theme_red_controls",
+      "stepId": "3",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:30:55.901Z",
+      "sha256": "6da5ca157ce0b3ad15f50d2372a1828cb98632c0035b7be36da5b696190f3b97"
+    },
+    {
+      "name": "012-after.png",
+      "caseId": "theme_red_controls",
+      "stepId": "4",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:31:00.787Z",
+      "sha256": "fae5fd0f1362904ac23709cee81dc2d32b4cad3395cb26e4d7b85eb0cb177d15"
+    },
+    {
+      "name": "013-before.png",
+      "caseId": "counter_screen_initial",
+      "stepId": "1",
+      "phase": "before",
+      "createdAt": "2026-12-24T13:31:12.580Z",
+      "sha256": "fae5fd0f1362904ac23709cee81dc2d32b4cad3395cb26e4d7b85eb0cb177d15"
+    },
+    {
+      "name": "014-after.png",
+      "caseId": "counter_screen_initial",
+      "stepId": "1",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:31:20.854Z",
+      "sha256": "3410032b7e7021fb2b4d35c50c1c1b5ad764106a0463c4c59f47a0290677e289"
+    },
+    {
+      "name": "015-after.png",
+      "caseId": "counter_screen_initial",
+      "stepId": "2",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:31:26.103Z",
+      "sha256": "fae5fd0f1362904ac23709cee81dc2d32b4cad3395cb26e4d7b85eb0cb177d15"
+    },
+    {
+      "name": "016-after.png",
+      "caseId": "counter_screen_initial",
+      "stepId": "3",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:31:31.082Z",
+      "sha256": "fae5fd0f1362904ac23709cee81dc2d32b4cad3395cb26e4d7b85eb0cb177d15"
+    },
+    {
+      "name": "017-after.png",
+      "caseId": "counter_screen_initial",
+      "stepId": "4",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:31:35.995Z",
+      "sha256": "fae5fd0f1362904ac23709cee81dc2d32b4cad3395cb26e4d7b85eb0cb177d15"
+    },
+    {
+      "name": "018-before.png",
+      "caseId": "counter_screen_actions",
+      "stepId": "1",
+      "phase": "before",
+      "createdAt": "2026-12-24T13:31:49.530Z",
+      "sha256": "fae5fd0f1362904ac23709cee81dc2d32b4cad3395cb26e4d7b85eb0cb177d15"
+    },
+    {
+      "name": "019-after.png",
+      "caseId": "counter_screen_actions",
+      "stepId": "1",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:31:56.310Z",
+      "sha256": "3410032b7e7021fb2b4d35c50c1c1b5ad764106a0463c4c59f47a0290677e289"
+    },
+    {
+      "name": "020-before.png",
+      "caseId": "counter_screen_actions",
+      "stepId": "2",
+      "phase": "before",
+      "createdAt": "2026-12-24T13:31:57.866Z",
+      "sha256": "2ffd911a4be2afe537a9a8ed6b6ef147ee1c7edab2f0fd2331975ba00ea9e013"
+    },
+    {
+      "name": "021-after.png",
+      "caseId": "counter_screen_actions",
+      "stepId": "2",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:32:04.671Z",
+      "sha256": "83bbdf4e548804febbdd071530bce24bc182adc22cf27cf158028c4782daef82"
+    },
+    {
+      "name": "022-before.png",
+      "caseId": "counter_screen_actions",
+      "stepId": "3",
+      "phase": "before",
+      "createdAt": "2026-12-24T13:32:05.703Z",
+      "sha256": "83bbdf4e548804febbdd071530bce24bc182adc22cf27cf158028c4782daef82"
+    },
+    {
+      "name": "023-after.png",
+      "caseId": "counter_screen_actions",
+      "stepId": "3",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:32:11.953Z",
+      "sha256": "cb8a84b608bcba8de8063a06e00b56d028a8a835f87eeb4fe0d58a1fb9ed03c5"
+    },
+    {
+      "name": "024-before.png",
+      "caseId": "counter_screen_actions",
+      "stepId": "4",
+      "phase": "before",
+      "createdAt": "2026-12-24T13:32:13.103Z",
+      "sha256": "cb8a84b608bcba8de8063a06e00b56d028a8a835f87eeb4fe0d58a1fb9ed03c5"
+    },
+    {
+      "name": "025-after.png",
+      "caseId": "counter_screen_actions",
+      "stepId": "4",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:32:19.752Z",
+      "sha256": "cb8a84b608bcba8de8063a06e00b56d028a8a835f87eeb4fe0d58a1fb9ed03c5"
+    },
+    {
+      "name": "026-after.png",
+      "caseId": "counter_screen_actions",
+      "stepId": "5",
+      "phase": "after",
+      "createdAt": "2026-12-24T13:32:25.578Z",
+      "sha256": "cb8a84b608bcba8de8063a06e00b56d028a8a835f87eeb4fe0d58a1fb9ed03c5"
+    }
+  ]
+}
