@@ -1,7 +1,7 @@
 # helloworld
 
-A React Native Community CLI app for Android that displays only a centered
-Hello World heading with the test ID `heading`.
+A React Native Community CLI app for Android that displays a modular counter
+screen with increment and decrement controls.
 
 ## Windows setup
 
@@ -46,9 +46,9 @@ debug app for the connected emulator's architecture.
 npm.cmd run android
 ```
 
-Change the heading in `App.tsx` and save. Fast Refresh
-should show the edit. If needed, open the developer
-menu with `adb.exe shell input keyevent 82` and enable Fast Refresh.
+Edit the modular components under `components/` or the screen container in
+`App.tsx` and save. Fast Refresh should show the update. If needed, open the
+developer menu with `adb.exe shell input keyevent 82` and enable Fast Refresh.
 Rebuild after native changes.
 
 To reopen an installed build after restarting the emulator, keep Metro
@@ -69,7 +69,7 @@ npm.cmd run test:android
 ```
 
 The test restarts the app, waits up to 45 seconds for the `heading` element
-in Android's UI hierarchy, and checks that its text is exactly `Hello World`.
+in Android's UI hierarchy, and checks that its text is exactly `Counter App`.
 It uses Node's built-in test runner and Android UI Automator via ADB.
 No additional packages are needed.
 
