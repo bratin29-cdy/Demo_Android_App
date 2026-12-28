@@ -1,0 +1,129 @@
+{
+  "planVersion": 1,
+  "planHash": "c1c55184169eaa4de8c5f990d3b82a35e9826e183786a91f80d9825ff3d309ca",
+  "attempt": "d599bbe9-c7b5-4c17-9f55-4ca84c79956b",
+  "source": "923f6db3c2996730bcab029422c7b4fe80b3060e5321bba97b7816b783015ddd",
+  "apkSha256": "54750c194e81d5864ed94f2da0ed89a47227a11c63ea2ff78935949d04dcb28f",
+  "nativeFingerprint": "112ae1f9db328219b766d8dbd89992bb5b5ae806e48bd66fccbcee14ebceda97",
+  "apkReused": true,
+  "revision": "242893e18ea7e653084b5aeb4fc38fc5132cc09f",
+  "image": "sha256:681650c35065e7e72ef0e34ad134852a51d1105ef4cb4790959cab735fc0fbd0",
+  "device": "emulator-5554",
+  "package": "com.helloworld",
+  "launched": true,
+  "started": "2026-12-28T13:12:51.035Z",
+  "finished": "2026-12-28T13:14:54.724Z",
+  "status": "passed",
+  "issue": "—",
+  "exclusions": [
+    "No unsupported requirements identified from the provided source and approved diff."
+  ],
+  "priorAttempts": [],
+  "filesHash": "99e1cb4b3cfa82e30289c13c97e1a2cdb520201389417b38f22b98bec56ebfd7",
+  "cases": [
+    {
+      "caseId": "case_heading_text_updated",
+      "requirementId": "req_heading_text",
+      "title": "App shows the updated header text",
+      "priority": "required",
+      "status": "passed",
+      "steps": [
+        {
+          "step": "1",
+          "action": "launch_app",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Activity restarted",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "2",
+          "action": "assert_text_visible",
+          "status": "passed",
+          "expected": "How are you",
+          "observed": "How are you",
+          "error": "—",
+          "captureError": "—"
+        }
+      ]
+    },
+    {
+      "caseId": "case_heading_stable_id",
+      "requirementId": "req_heading_stable_id",
+      "title": "Heading keeps a stable accessible value on the existing testID",
+      "priority": "optional",
+      "status": "passed",
+      "steps": [
+        {
+          "step": "1",
+          "action": "launch_app",
+          "status": "passed",
+          "expected": "—",
+          "observed": "Activity restarted",
+          "error": "—",
+          "captureError": "—"
+        },
+        {
+          "step": "2",
+          "action": "assert_value_equals",
+          "status": "passed",
+          "expected": "How are you",
+          "observed": "How are you",
+          "error": "—",
+          "captureError": "—"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "name": "001-before.png",
+      "caseId": "case_heading_text_updated",
+      "stepId": "1",
+      "phase": "before",
+      "createdAt": "2026-12-28T13:13:49.734Z",
+      "sha256": "b02fbe94f2c91d502898b2b6bf28ba4dfb1c6f63b3fdc8e49d0b3cdbcec389ef"
+    },
+    {
+      "name": "002-after.png",
+      "caseId": "case_heading_text_updated",
+      "stepId": "1",
+      "phase": "after",
+      "createdAt": "2026-12-28T13:14:02.160Z",
+      "sha256": "b02fbe94f2c91d502898b2b6bf28ba4dfb1c6f63b3fdc8e49d0b3cdbcec389ef"
+    },
+    {
+      "name": "003-after.png",
+      "caseId": "case_heading_text_updated",
+      "stepId": "2",
+      "phase": "after",
+      "createdAt": "2026-12-28T13:14:09.589Z",
+      "sha256": "b02fbe94f2c91d502898b2b6bf28ba4dfb1c6f63b3fdc8e49d0b3cdbcec389ef"
+    },
+    {
+      "name": "004-before.png",
+      "caseId": "case_heading_stable_id",
+      "stepId": "1",
+      "phase": "before",
+      "createdAt": "2026-12-28T13:14:27.845Z",
+      "sha256": "b02fbe94f2c91d502898b2b6bf28ba4dfb1c6f63b3fdc8e49d0b3cdbcec389ef"
+    },
+    {
+      "name": "005-after.png",
+      "caseId": "case_heading_stable_id",
+      "stepId": "1",
+      "phase": "after",
+      "createdAt": "2026-12-28T13:14:42.381Z",
+      "sha256": "b02fbe94f2c91d502898b2b6bf28ba4dfb1c6f63b3fdc8e49d0b3cdbcec389ef"
+    },
+    {
+      "name": "006-after.png",
+      "caseId": "case_heading_stable_id",
+      "stepId": "2",
+      "phase": "after",
+      "createdAt": "2026-12-28T13:14:49.257Z",
+      "sha256": "b02fbe94f2c91d502898b2b6bf28ba4dfb1c6f63b3fdc8e49d0b3cdbcec389ef"
+    }
+  ]
+}
